@@ -1,4 +1,6 @@
-Welcome to the Project---Entrepreneurism-Ethics wiki!
+SignaLens---
+Entrepreneurism-Ethics wiki!
+Created by Brian Ha and Eli Datz
 
 Business Idea Name: SignaLens
 Summary:
