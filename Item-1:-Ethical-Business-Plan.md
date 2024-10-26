@@ -43,74 +43,74 @@ Objective 3: Increase user adoption to 10,000 active users within the first 18 m
 
 Okr 1 translation accuracy
 
-     -get 95% accuracy in real-time sign language translation measured by Benchmark testing, testing the AI system on sign language gestures as well as 
-     lip reading from different regions and demographics, comparing the ai translation to what’s correct as well as translations humans verify, where it 
-     will be successful if we achieve at least 95 percent from benchmark and user feedback after a couple of thousand translations.
+-get 95% accuracy in real-time sign language translation measured by Benchmark testing, testing the AI system on sign language gestures as well as 
+lip reading from different regions and demographics, comparing the ai translation to what’s correct as well as translations humans verify, where it 
+will be successful if we achieve at least 95 percent from benchmark and user feedback after a couple of thousand translations.
 
 Okr 2 user satisfaction
 
-     -Getting at least 80 percent will be measured through customer feedback surveys: After 3, 6, and 12 months of product usage, we send customers a 
-     satisfaction survey through app, sms, email, social media, website/customer portal, or paper surveys. These surveys will ask the user to rate their 
-     experience through areas such as how easy it is to use, translation accuracy, how they like the layout, customer support, and even what they 
-     recommend. We want at least 80 percent satisfaction for it to be considered successful.
+-Getting at least 80 percent will be measured through customer feedback surveys: After 3, 6, and 12 months of product usage, we send customers a 
+satisfaction survey through app, sms, email, social media, website/customer portal, or paper surveys. These surveys will ask the user to rate their 
+experience through areas such as how easy it is to use, translation accuracy, how they like the layout, customer support, and even what they 
+recommend. We want at least 80 percent satisfaction for it to be considered successful.
 
 Okr 3 user privacy, freedom of communication, data sovereignty
 
-     -Privacy compliance: regular checks by outside companies, that check the encryption process and evaluate it, from those regular checks the outside 
-     company reports to SignaLens if it complies and what can be better/improved, it is successful if the report comes back as passing
+-Privacy compliance: regular checks by outside companies, that check the encryption process and evaluate it, from those regular checks the outside 
+company reports to SignaLens if it complies and what can be better/improved, it is successful if the report comes back as passing
 
 
 **C.3: Ethical Impacts/Issues**
 
 Okr 1 
 
-     -The AI/machine learning used to interpret sign language and lip reading could be biased if it is not taking data from a diverse standpoint, such as 
-     different regions, dialects, age groups, the accuracy for those who are older, non-standard sign language users, those with disabilities will not be 
-     as accurate, all leading to miscommunication/exclusion of groups. Another ethical impact/issue would be reliance on AI believing it is 100% accurate 
-     since it can make mistakes misunderstandings/ misinterpretations can occur, and in a worst-case scenario in an emergency all misleading from 
-     inaccurate communication
+-The AI/machine learning used to interpret sign language and lip reading could be biased if it is not taking data from a diverse standpoint, such as 
+different regions, dialects, age groups, the accuracy for those who are older, non-standard sign language users, those with disabilities will not be 
+as accurate, all leading to miscommunication/exclusion of groups. Another ethical impact/issue would be reliance on AI believing it is 100% accurate 
+since it can make mistakes misunderstandings/ misinterpretations can occur, and in a worst-case scenario in an emergency all misleading from 
+inaccurate communication
 
 Okr 2
 
-     -The surveys may be biased since if the surveys are only sent to those who are familiar with new technology, their feedback does not represent any 
-     of those who are not familiar with the new technology, such as older people or those with not much experience in technology, or those with 
-     disabilities. Such a narrow scope will be biased and not inclusive/get proper feedback. Not sending enough surveys as well.
+-The surveys may be biased since if the surveys are only sent to those who are familiar with new technology, their feedback does not represent any 
+of those who are not familiar with the new technology, such as older people or those with not much experience in technology, or those with 
+disabilities. Such a narrow scope will be biased and not inclusive/get proper feedback. Not sending enough surveys as well.
 
 Okr 3
-     -The ethical issues this can bring would be issues regarding transparency since users may not understand how their data is protected, or if 
-     protected at all, or it can completely lower the user's guard making them believe their data is a hundred percent always protected without a worry. 
+-The ethical issues this can bring would be issues regarding transparency since users may not understand how their data is protected, or if 
+protected at all, or it can completely lower the user's guard making them believe their data is a hundred percent always protected without a worry. 
 
 
 **C.4: Ethical Safeguards**
 
 Okr 1:
  
-     1. Have diverse training data, use training datasets that include sign languages from many different regions, dialects, and demographics such as age 
-     gender, and disability status. As well as the same for lip reading, how each different region, dialect, and demographic speak to create a broad, and 
-     accurate knowledge.
-     2. Set up a target to gather data from at least 20 different sign languages and make sure it's balanced the representations of each listed area 
-     above to eliminate biases
-     3. Also have human oversight for critical communication, where for example there could be an emergency button that links the user with a human 
-     interpreter in case of critical scenarios where the user needs support from a human as well so we could eliminate the chance that AI makes a mistake 
-     in the translation/interpretation by double-checking/cross-checking with a human interpreter on the side.
-     4. A button to call assistance/also when AI translation accuracy confidence falls below 90%, a feature to bring up human oversight.
+1. Have diverse training data, use training datasets that include sign languages from many different regions, dialects, and demographics such as age 
+gender, and disability status. As well as the same for lip reading, how each different region, dialect, and demographic speak to create a broad, and 
+accurate knowledge.
+2. Set up a target to gather data from at least 20 different sign languages and make sure it's balanced the representations of each listed area 
+above to eliminate biases
+3. Also have human oversight for critical communication, where for example there could be an emergency button that links the user with a human 
+interpreter in case of critical scenarios where the user needs support from a human as well so we could eliminate the chance that AI makes a mistake 
+in the translation/interpretation by double-checking/cross-checking with a human interpreter on the side.
+4. A button to call assistance/also when AI translation accuracy confidence falls below 90%, a feature to bring up human oversight.
 
 Okr 2:
 
-     1. To make sure we get proper feedback/surveys distributed make sure satisfaction surveys are accessible to a wide variety to ensure representation 
-     across different demographics, such as range of ages, tech-savvy, income levels, physical disabilities
-     2. Distribute through email, app, mail, and phone interview, where we want at least 30-40% responses from older folks and nonurban areas
-     Also work with organizations that support those with disabilities such as those who are mute/ deaf, to distribute surveys and get feedback non- 
-     digitally to make sure we get feedback from those in this area
+1. To make sure we get proper feedback/surveys distributed make sure satisfaction surveys are accessible to a wide variety to ensure representation 
+across different demographics, such as range of ages, tech-savvy, income levels, physical disabilities
+2. Distribute through email, app, mail, and phone interview, where we want at least 30-40% responses from older folks and nonurban areas
+Also work with organizations that support those with disabilities such as those who are mute/ deaf, to distribute surveys and get feedback non- 
+digitally to make sure we get feedback from those in this area
 
 Okr 3:
 
-     1. To protect the data on another deeper level we will have those who specialize in cybersecurity and encryption help protect the data we store from 
-     users. We can also have outside companies who specialize in data privacy such as Deloitte [2] evaluate the methods the encryptors use.  We can 
-     measure its effectiveness by the outside company’s report on how effective it is.
-     2. Consent of data collection, where we inform users what specifically we are collecting as well as ask for consent before we collect the data just 
-     like CCPA [1]. We could hire experts on data privacy and developers to create an initial prompt that displays the consent form and agreements. We 
-     can measure the effectiveness by tracking the percentage of those who comply and is successful if 95% or more agree and consent
+1. To protect the data on another deeper level we will have those who specialize in cybersecurity and encryption help protect the data we store from 
+users. We can also have outside companies who specialize in data privacy such as Deloitte [2] evaluate the methods the encryptors use.  We can 
+measure its effectiveness by the outside company’s report on how effective it is.
+2. Consent of data collection, where we inform users what specifically we are collecting as well as ask for consent before we collect the data just 
+like CCPA [1]. We could hire experts on data privacy and developers to create an initial prompt that displays the consent form and agreements. We 
+can measure the effectiveness by tracking the percentage of those who comply and is successful if 95% or more agree and consent
 
 
 
