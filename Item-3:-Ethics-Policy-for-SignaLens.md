@@ -20,7 +20,7 @@ Continuous Improvement:
 Our commitment to ethical practices includes regularly reviewing and updating our policies to adapt to new challenges and advancements in technology. We are dedicated to maintaining high ethical standards and agility in responding to evolving needs and ethical expectations. By establishing a regular evaluation process with input from ethics experts and user feedback, we ensure that SignaLens remains a trusted, forward-thinking leader in privacy, accessibility, and ethical innovation.
 
 
-### **B. Board:**
+### **B. Board**
 1. Brad Smith
 
 Brad Smith, Microsoft’s President and Vice Chair, is a renowned figure in tech ethics and policy. He has been instrumental in shaping Microsoft's initiatives surrounding artificial intelligence, data privacy, and accessibility, focusing on policies that safeguard user rights and privacy. Smith’s work advocating for ethical AI use and data sovereignty makes him an ideal advisor for SignaLens as it aims to protect user privacy and manage data responsibly. His expertise in tech regulations and ethical considerations would provide SignaLens with valuable guidance to navigate complex regulatory landscapes and to foster transparency and user trust.
