@@ -55,6 +55,35 @@ Okr 2 user privacy, freedom of communication, data sovereignty
 -Privacy compliance: regular checks by outside companies, that check the encryption process and evaluate it, from those regular checks the outside 
 company reports to SignaLens if it complies and what can be better/improved, it is successful if the report comes back as passing. SignaLens metrics for privacy and security will involve continuous stakeholder engagement, particularly with businesses, enterprises, healthcare providers, and educational institutions that may implement the tool to facilitate communication with deaf and hard-of-hearing individuals. This customer base places high value on data security, as sensitive information must be shared across channels with assurance of privacy protection. Additionally, cloud service providers, such as Google Cloud, contribute to storing and processing data, and partnerships with such services demand close attention to data management standards. Relationships between stakeholders are strengthened through these compliance efforts, as users and developers share feedback to improve the platform’s capabilities and data handling. Governments and companies maintain a complementary relationship where regulatory bodies enforce user data privacy rules, while SignaLens remains committed to transparency and compliance. In this way, the platform caters to a diverse demographic of users with various communication needs and varied income levels, from diverse racial and ethnic backgrounds, and organizations looking to enhance inclusive communication for users with speech and hearing impairments.
 
+-Measurable Outcomes and Experimentation: 
+To gauge the effectiveness of user privacy and data protection efforts, SignaLens will use a range of measurable metrics and supporting experiments, ensuring consistent alignment with compliance and user trust goals.
+
+     1. Compliance Audits and Certifications:
+
+        * Metric: Achieve quarterly compliance audit success, targeting 100% pass rates by year-end.
+        * Experiment: Conduct third-party audits (e.g., Deloitte[2]) every quarter to assess adherence to GDPR and CCPA standards. Testing will include 
+          reviewing data handling processes and privacy control effectiveness to ensure the platform consistently meets privacy laws for high compliance.
+
+     2. User Trust and Privacy Satisfaction Survey:
+
+        * Metric: Reach a 90% satisfaction rate regarding privacy and data security in annual user surveys.
+        * Experiment: Conduct bi-annual user surveys with a sample size of at least 300 users. Questions could include ratings on privacy perceptions and 
+          ease of data control access, helping gauge if users feel their information is handled securely.
+
+     3. Privacy Incident Monitoring and Reduction:
+
+        * Metric: Achieve fewer than 1% affected users per year due to privacy-related incidents.
+        * Experiment: Set up real-time tracking and regular reporting on any privacy breaches. Implement A/B testing on new security features to analyze 
+          incident reduction rates, refining the platform's security features to minimize potential breaches.
+
+     4. User Engagement with Privacy Controls:
+
+        * Metric: Achieve a 75% usage rate of privacy controls, such as data access, modification, or deletion, to ensure users are aware of and engage 
+          with data management options.
+        * Experiment: Run an A/B test on notifications prompting users to review their data privacy settings, then track and analyze engagement. Compare 
+          engagement rates pre- and post-notification to determine the most effective strategies for encouraging regular privacy control interactions.
+
+
 Okr 3 user satisfaction
 
 -Getting at least 80 percent will be measured through customer feedback surveys: After 3, 6, and 12 months of product usage, we send customers a 
