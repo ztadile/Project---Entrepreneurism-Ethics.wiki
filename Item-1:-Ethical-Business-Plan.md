@@ -91,8 +91,8 @@ To gauge the effectiveness of user privacy and data protection efforts, SignaLen
              Version B (new security features implemented) -
              Enhanced security measures such as two factor authentication or a more advanced real-time anomaly 
              detection system that tracks user behavior patterns to identify suspicious activity. A real-time threat
-             detection system that could flag unusual login patterns, user behavior anomalies, or data access that does not follow 
-             typical usage trends.
+             detection system that could flag unusual login patterns, user behavior anomalies, or data access that does 
+             not follow typical usage trends.
 
      4. User Engagement with Privacy Controls:
 
