@@ -61,29 +61,48 @@ To gauge the effectiveness of user privacy and data protection efforts, SignaLen
      1. Compliance Audits and Certifications:
 
         * Metric: Achieve quarterly compliance audit success, targeting 100% pass rates by year-end.
-        * Experiment: Conduct third-party audits (e.g., Deloitte[2]) every quarter to assess adherence to GDPR and CCPA standards. 
-          Testing will include reviewing data handling processes and privacy control effectiveness to ensure the platform consistently 
-          meets privacy laws for high compliance.
+        * Experiment: Conduct third-party audits (e.g., Deloitte[2]) every quarter to assess adherence to GDPR and 
+          CCPA standards. Testing will include reviewing data handling processes and privacy control effectiveness
+          to ensure the platform consistently meets privacy laws for high compliance.
 
      2. User Trust and Privacy Satisfaction Survey:
 
         * Metric: Reach a 90% satisfaction rate regarding privacy and data security in annual user surveys.
-        * Experiment: Conduct bi-annual user surveys with a sample size of at least 300 users. Questions could include ratings 
-          on privacy perceptions and ease of data control access, helping gauge if users feel their information is handled securely.
+        * Experiment: Conduct bi-annual user surveys with a sample size of at least 300 users. Questions could 
+          include ratings on privacy perceptions and ease of data control access, helping gauge if users feel 
+          their information is handled securely.
+        **QUESTIONS:**
+        1. "On a scale of 1-10, how confident are you in the privacy of your data on SignaLens?"
+        2. "Would you recommend SignaLens based on its privacy features?" (Yes/No)
+        3. "How well-informed do you feel about how your data is collected and used?"
 
      3. Privacy Incident Monitoring and Reduction:
 
         * Metric: Achieve fewer than 1% of affected users per year due to privacy-related incidents.
-        * Experiment: Set up real-time tracking and regular reporting on any privacy breaches. Implement A/B testing on new security 
-          features to analyze incident reduction rates, refining the platform's security features to minimize potential breaches.
+        * Experiment: Set up real-time tracking and regular reporting on any privacy breaches. Implement 
+          testing on new security features to analyze incident reduction rate involving two groups, one 
+          exposed to the current security measures and another exposed to the new, modified version. The goal is to 
+          gather data on which version is more effective in preventing or reducing privacy incidents.
+
+          Ex: 
+             Version A (current security feature) - The platform might use basic authentication alerts triggered
+             when suspicious login attempts are detected, or send notifications when users access the platform 
+             from unrecognized devices.
+             Version B (new security features implemented) -
+             Enhanced security measures such as two factor authentication or a more advanced real-time anomaly 
+             detection system that tracks user behavior patterns to identify suspicious activity. A real-time threat
+             detection system that could flag unusual login patterns, user behavior anomalies, or data access that does not follow 
+             typical usage trends.
 
      4. User Engagement with Privacy Controls:
 
-        * Metric: Achieve a 75% usage rate of privacy controls, such as data access, modification, or deletion, to ensure users are 
-          aware of and engage with data management options.
-        * Experiment: Run an A/B test on notifications prompting users to review their data privacy settings, then track and analyze
-          engagement. Compare engagement rates pre- and post-notification to determine the most effective strategies for encouraging
-          regular privacy control interactions.
+        * Metric: Achieve a 75% usage rate of privacy controls, such as data access, modification, or deletion, 
+          to ensure users are aware of and engage with data management options.
+        * Experiment: Conduct usability testing with 50 users, observing whether they can independently find 
+          and use privacy settings within the app. Track metrics such as the time it takes to find privacy settings, 
+          success rates in modifying or deleting data, and user satisfaction after using the feature.
+             -"Was it easy to navigate the privacy settings?" and "How satisfied were you with the control 
+               options provided for your data?"
 
 
 Okr 3 user satisfaction
