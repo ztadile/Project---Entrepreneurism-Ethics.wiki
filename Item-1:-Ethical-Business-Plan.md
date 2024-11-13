@@ -78,9 +78,93 @@ Okr 2
 protected at all, or it can completely lower the user's guard making them believe their data is a hundred percent always protected without a worry.
 > The real world computer ethics case of the proposed WeChat Ban[3] initiated by the Trump administration in 2020 portrays the ethical issue of user data and privacy, “The Trump Administration has argued that WeChat, which is owned by Chinese company Tencent, is a national security risk because the Chinese government can use the app to disseminate propaganda and steal private data from users” [4]. This shows how they were concerned that WeChat could allow the Chinese government to access user data, therefore threatening the user data and privacy of American citizens. This situation depicts the ethical question of user data and how it is to be handled, as well as who controls it.
 
-A major potential ethical impact could come up from using SignaLens is related to the WeChat ban and the how the user data privacy and control is handled, since the smart glasses utilizes a camera, microphone, and ai lip tracking features, it will collect sensitive user data like audio, video, personal conversations of people who have no idea.
+> A major potential ethical impact could come up from using SignaLens is related to the WeChat ban and the how the user data privacy and control is handled, since the smart glasses utilizes a camera, microphone, and ai lip tracking features, it will collect sensitive user data like audio, video, personal conversations of people who have no idea.
 
-![Capture](https://github.com/user-attachments/assets/8cd85f17-34b0-41ad-890e-5192daaffa53)
+> ![Capture](https://github.com/user-attachments/assets/8cd85f17-34b0-41ad-890e-5192daaffa53)
+
+> 1. Customers
+
+>    a. Financial Risk (Low): The financial risk for customers is low since using SignaLens doesn't involve a monetary transaction or investment by 
+     users. They won’t face direct financial loss by using the product, as its primary goal is to facilitate communication rather than involve any 
+     financial services.
+
+>    b. Privacy Risk (High): Privacy risk is high because customers could be sharing personal or sensitive data that, if mishandled, could lead to severe 
+     consequences such as identity theft, personal safety risks, or loss of privacy. If user data privacy isn’t protected properly and a breach occurs, 
+     it would lead to not only a loss of trust but also potential exposure of private, sensitive information.
+
+>    c.Conflicting Interest Risk (Mid): This risk is moderate because customers would likely want full transparency on how their data is being used, and 
+     they would have concerns if data were collected for profit-driven reasons without clear user consent. This can create tension between user 
+     expectations of privacy and transparency and the company's objectives in data collection.
+
+>    d.Violation of Rights (High): There is a high risk of rights violations if user data is mishandled. A breach or misuse of data would infringe upon 
+     users' right to privacy and autonomy over their information, potentially leading to legal issues and a serious erosion of user trust.
+
+> 2. Company
+
+>    a. Financial Risk (High): The company faces high financial risk if it fails to comply with global data privacy laws and standards like GDPR or CCPA. 
+     Such failure could lead to hefty fines, legal battles, and long-term financial repercussions, impacting both current finances and future 
+     profitability, which could ultimately destabilize the company's financial base.
+
+>    b. Privacy Risk (Mid): Protecting user privacy is a critical responsibility. If a breach occurs, it could lead to a significant loss of reputation and trust, which could make users wary of the platform, affecting growth and engagement. While not as immediate a financial risk, the brand's image and public perception are at stake.
+
+>    c.Conflicting Interests (Mid): There’s a moderate risk here because of the balance the company needs to maintain between profitability and 
+     respecting user privacy. To generate profit, the company might need to analyze user data to improve and monetize features, but they must avoid 
+     compromising user trust or crossing privacy boundaries.
+
+>    d.Violation of Rights (Mid): If the company fails to inform users about data usage or mishandles user data, this would constitute a violation of 
+     rights. They must ensure transparency, so users are fully aware of their rights and how their data is used. Failure to do so could lead to both 
+     ethical and legal consequences.
+
+> 3. Software Developers
+
+>    a. Financial Risk (Mid): Developers face a medium financial risk as the product they build must meet regulatory standards. If the developed system 
+     fails to comply with privacy laws, it can lead to privacy breaches that result in financial penalties and legal action against the company.
+
+>    b. Privacy Risk (Mid): Developers hold a significant responsibility in ensuring that the systems they design protect user privacy. If they overlook 
+     data privacy measures or implement weak security, it could lead to vulnerabilities, putting user data at risk of unauthorized access.
+
+>    c. Conflicting Interests (Low): There’s a relatively low risk of conflicting interests for developers, as their primary focus is on fulfilling user 
+     needs and ensuring the platform meets privacy and compliance standards. Their priorities tend to align more closely with user privacy and data 
+     protection rather than profit motives.
+
+>    d. Violation of Rights (Low): Developers generally work within an ethical framework designed to protect user rights. However, if they neglect these 
+     standards, it could result in inadvertent rights violations. Though typically low-risk, developers should always prioritize building systems that 
+     respect user rights and privacy.
+
+> 4. Organizations
+
+>    a. Financial Risk (Low): Organizations endorsing or supporting SignaLens face low financial risk directly from the platform, as they are not 
+     financially responsible for the tool itself. However, if SignaLens mishandles data, these organizations’ reputations are on the line, potentially 
+     leading to an indirect financial impact through loss of trust.
+
+>    b. Privacy Risk (High): Organizations may face a high privacy risk if SignaLens collects data without user consent or improperly secures it. Since 
+     organizations could be endorsing or using this tool, a breach would require immediate action, which could affect their association with SignaLens 
+     and require distancing to avoid reputational damage.
+
+>    c. Conflicting Interests (Mid): There is a moderate level of conflicting interests for organizations, as they must balance user rights and data 
+     privacy with the practical needs and data use goals of SignaLens. Maintaining transparency with users while utilizing the data in a beneficial way 
+     is key to keeping this balance.
+
+>    d.Violation of Rights (Mid): Organizations must be vigilant about respecting user rights, especially regarding data usage and privacy. If SignaLens 
+     doesn't align with an organization's standards or privacy expectations, it could indirectly violate the organization’s ethical commitments to its 
+     users and stakeholders.
+
+> 5.Government
+
+>    a.Financial Risk (Mid): Governments hold a medium financial risk if they fail to enforce data privacy regulations effectively. If they overlook 
+     companies like SignaLens that don’t comply with data privacy standards, it could reflect poorly on regulatory agencies and lead to public distrust, 
+     eventually demanding governmental resources to rectify.
+
+>    b. Privacy Risk (High): There’s a high level of privacy risk if the government fails to ensure that companies like SignaLens protect user data 
+     adequately. Public confidence in data security is heavily influenced by governmental regulation, and a failure here would heighten public concerns 
+     about data security.
+
+>    c. Conflicting Interests (High): Governments face high conflicting interest risk between encouraging technological advancements and protecting user 
+     data privacy. Technology is crucial for progress, but data privacy must be secured to safeguard user rights, creating an ongoing challenge for 
+     policymakers.
+
+>    d. Violation of Rights (High): Inadequate management and protection of user data could lead to severe violations of citizens' rights, making this a 
+     high-risk issue. The government must enforce regulations to protect against such breaches, as failures here would impact citizen trust and safety.
 
  
 
