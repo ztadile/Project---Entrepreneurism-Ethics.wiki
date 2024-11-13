@@ -92,11 +92,11 @@ protected at all, or it can completely lower the user's guard making them believ
      consequences such as identity theft, personal safety risks, or loss of privacy. If user data privacy isn’t protected properly and a breach occurs, 
      it would lead to not only a loss of trust but also potential exposure of private, sensitive information.
 
->    c.Conflicting Interest Risk (Mid): This risk is moderate because customers would likely want full transparency on how their data is being used, and 
+>    c. Conflicting Interest Risk (Mid): This risk is moderate because customers would likely want full transparency on how their data is being used, and 
      they would have concerns if data were collected for profit-driven reasons without clear user consent. This can create tension between user 
      expectations of privacy and transparency and the company's objectives in data collection.
 
->    d.Violation of Rights (High): There is a high risk of rights violations if user data is mishandled. A breach or misuse of data would infringe upon 
+>    d. Violation of Rights (High): There is a high risk of rights violations if user data is mishandled. A breach or misuse of data would infringe upon 
      users' right to privacy and autonomy over their information, potentially leading to legal issues and a serious erosion of user trust.
 
 > 2. Company
