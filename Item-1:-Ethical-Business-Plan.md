@@ -71,7 +71,7 @@ To gauge the effectiveness of user privacy and data protection efforts, SignaLen
         * Experiment: Conduct bi-annual user surveys with a sample size of at least 300 users. Questions could 
           include ratings on privacy perceptions and ease of data control access, helping gauge if users feel 
           their information is handled securely.
-        **QUESTIONS:**
+        QUESTIONS:
         1. "On a scale of 1-10, how confident are you in the privacy of your data on SignaLens?"
         2. "Would you recommend SignaLens based on its privacy features?" (Yes/No)
         3. "How well-informed do you feel about how your data is collected and used?"
