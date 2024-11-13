@@ -105,13 +105,15 @@ protected at all, or it can completely lower the user's guard making them believ
      Such failure could lead to hefty fines, legal battles, and long-term financial repercussions, impacting both current finances and future 
      profitability, which could ultimately destabilize the company's financial base.
 
->    b. Privacy Risk (Mid): Protecting user privacy is a critical responsibility. If a breach occurs, it could lead to a significant loss of reputation and trust, which could make users wary of the platform, affecting growth and engagement. While not as immediate a financial risk, the brand's image and public perception are at stake.
+>    b. Privacy Risk (Mid): Protecting user privacy is a critical responsibility. If a breach occurs, it could lead to a significant loss of reputation 
+     and trust, which could make users wary of the platform, affecting growth and engagement. While not as immediate a financial risk, the brand's image 
+     and public perception are at stake.
 
->    c.Conflicting Interests (Mid): There’s a moderate risk here because of the balance the company needs to maintain between profitability and 
+>    c. Conflicting Interests (Mid): There’s a moderate risk here because of the balance the company needs to maintain between profitability and 
      respecting user privacy. To generate profit, the company might need to analyze user data to improve and monetize features, but they must avoid 
      compromising user trust or crossing privacy boundaries.
 
->    d.Violation of Rights (Mid): If the company fails to inform users about data usage or mishandles user data, this would constitute a violation of 
+>    d. Violation of Rights (Mid): If the company fails to inform users about data usage or mishandles user data, this would constitute a violation of 
      rights. They must ensure transparency, so users are fully aware of their rights and how their data is used. Failure to do so could lead to both 
      ethical and legal consequences.
 
