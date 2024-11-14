@@ -103,8 +103,8 @@ To gauge the effectiveness of user privacy and data protection efforts, SignaLen
         * Metric: Achieve a 75% usage rate of privacy controls, such as data access, modification, or deletion, 
           to ensure users are aware of and engage with data management options.
         * Experiment: Conduct usability testing with 50 users, observing whether they can independently find 
-          and use privacy settings within the app. Track metrics such as the time it takes to find privacy settings, 
-          success rates in modifying or deleting data, and user satisfaction after using the feature.
+          and use privacy settings within the app. Track metrics such as the time it takes to find privacy
+          settings, success rates in modifying or deleting data, and user satisfaction after using the feature.
              -"Was it easy to navigate the privacy settings?" and "How satisfied were you with the control 
                options provided for your data?"
 
