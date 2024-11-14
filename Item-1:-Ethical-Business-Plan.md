@@ -246,6 +246,14 @@ interpreter in case of critical scenarios where the user needs support from a hu
 in the translation/interpretation by double-checking/cross-checking with a human interpreter on the side.
 4. A button to call assistance/also when AI translation accuracy confidence falls below 90%, a feature to bring up human oversight.
 
+
+Safeguard 1:
+
+Consent of data collection, where we inform users what specifically we are collecting as well as ask for consent before we collect the data just like CCPA [1]. We could hire experts on data privacy and developers to create an initial prompt that displays the consent form and agreements. We can measure the effectiveness by tracking the percentage of those who comply and is successful if 95% or more agree and consent
+Safeguard 2:
+
+To protect the data on another deeper level we will have those who specialize in cybersecurity and encryption help protect the data we store from users. We can also have outside companies who specialize in data privacy such as Deloitte [2] evaluate the methods the encryptors use.  We can measure its effectiveness by the outside company’s report on how effective it is.
+
 Okr 2:
 
 1. To make sure we get proper feedback/surveys distributed make sure satisfaction surveys are accessible to a wide variety to ensure representation 
@@ -254,14 +262,7 @@ across different demographics, such as range of ages, tech-savvy, income levels,
 Also work with organizations that support those with disabilities such as those who are mute/ deaf, to distribute surveys and get feedback non- 
 digitally to make sure we get feedback from those in this area
 
-Okr 3:
 
-1. To protect the data on another deeper level we will have those who specialize in cybersecurity and encryption help protect the data we store from 
-users. We can also have outside companies who specialize in data privacy such as Deloitte [2] evaluate the methods the encryptors use.  We can 
-measure its effectiveness by the outside company’s report on how effective it is.
-2. Consent of data collection, where we inform users what specifically we are collecting as well as ask for consent before we collect the data just 
-like CCPA [1]. We could hire experts on data privacy and developers to create an initial prompt that displays the consent form and agreements. We 
-can measure the effectiveness by tracking the percentage of those who comply and is successful if 95% or more agree and consent
 
 
 
