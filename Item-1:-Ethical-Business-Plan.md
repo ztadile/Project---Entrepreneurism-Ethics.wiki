@@ -201,7 +201,7 @@ protected at all, or it can completely lower the user's guard making them believ
      privacy with the practical needs and data use goals of SignaLens. Maintaining transparency with users while utilizing the data in a beneficial way 
      is key to keeping this balance.
 
->    d.Violation of Rights (Mid): Organizations must be vigilant about respecting user rights, especially regarding data usage and privacy. If SignaLens 
+>    d. Violation of Rights (Mid): Organizations must be vigilant about respecting user rights, especially regarding data usage and privacy. If SignaLens 
      doesn't align with an organization's standards or privacy expectations, it could indirectly violate the organization’s ethical commitments to its 
      users and stakeholders.
 
