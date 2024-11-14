@@ -56,14 +56,15 @@ Okr 2 user privacy, freedom of communication, data sovereignty
 company reports to SignaLens if it complies and what can be better/improved, it is successful if the report comes back as passing. SignaLens metrics for privacy and security will involve continuous stakeholder engagement, particularly with businesses, enterprises, healthcare providers, and educational institutions that may implement the tool to facilitate communication with deaf and hard-of-hearing individuals. This customer base places high value on data security, as sensitive information must be shared across channels with assurance of privacy protection. Additionally, cloud service providers, such as Google Cloud, contribute to storing and processing data, and partnerships with such services demand close attention to data management standards. Relationships between stakeholders are strengthened through these compliance efforts, as users and developers share feedback to improve the platform’s capabilities and data handling. Governments and companies maintain a complementary relationship where regulatory bodies enforce user data privacy rules, while SignaLens remains committed to transparency and compliance. In this way, the platform caters to a diverse demographic of users with various communication needs and varied income levels, from diverse racial and ethnic backgrounds, and organizations looking to enhance inclusive communication for users with speech and hearing impairments.
 
 -Measurable Outcomes and Experimentation: 
+
 To gauge the effectiveness of user privacy and data protection efforts, SignaLens will use a range of measurable metrics and supporting experiments, ensuring consistent alignment with compliance and user trust goals.
 
      1. Compliance Audits and Certifications:
 
         * Metric: Achieve quarterly compliance audit success, targeting 100% pass rates by year-end.
-        * Experiment: Conduct third-party audits (e.g., Deloitte[2]) every quarter to assess adherence to GDPR and 
-          CCPA standards. Testing will include reviewing data handling processes and privacy control effectiveness
-          to ensure the platform consistently meets privacy laws for high compliance.
+        * Experiment: Conduct third-party audits (e.g., Deloitte[2]) every quarter to assess adherence
+          to GDPR and CCPA standards. Testing will include reviewing data handling processes and privacy
+          control effectiveness to ensure the platform consistently meets privacy laws for high compliance.
 
      2. User Trust and Privacy Satisfaction Survey:
 
@@ -81,18 +82,21 @@ To gauge the effectiveness of user privacy and data protection efforts, SignaLen
         * Metric: Achieve fewer than 1% of affected users per year due to privacy-related incidents.
         * Experiment: Set up real-time tracking and regular reporting on any privacy breaches. Implement 
           testing on new security features to analyze incident reduction rate involving two groups, one 
-          exposed to the current security measures and another exposed to the new, modified version. The goal is to 
-          gather data on which version is more effective in preventing or reducing privacy incidents.
+          exposed to the current security measures and another exposed to the new, modified version. The goal 
+          is to gather data on which version is more effective in preventing or reducing privacy incidents.
 
           Ex: 
-             Version A (current security feature) - The platform might use basic authentication alerts triggered
-             when suspicious login attempts are detected, or send notifications when users access the platform 
-             from unrecognized devices.
+             Version A (current security feature) - 
+
+             The platform might use basic authentication alerts 
+             triggered when suspicious login attempts are detected, or send notifications when users 
+             access the platform from unrecognized devices.
              Version B (new security features implemented) -
-             Enhanced security measures such as two factor authentication or a more advanced real-time anomaly 
-             detection system that tracks user behavior patterns to identify suspicious activity. A real-time threat
-             detection system that could flag unusual login patterns, user behavior anomalies, or data access that does 
-             not follow typical usage trends.
+
+             Enhanced security measures such as two factor authentication or a more advanced real-time 
+             anomaly detection system that tracks user behavior patterns to identify suspicious activity.
+             A real-time threat detection system that could flag unusual login patterns, user behavior 
+             anomalies, or data access that does not follow typical usage trends.
 
      4. User Engagement with Privacy Controls:
 
