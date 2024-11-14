@@ -246,6 +246,7 @@ interpreter in case of critical scenarios where the user needs support from a hu
 in the translation/interpretation by double-checking/cross-checking with a human interpreter on the side.
 4. A button to call assistance/also when AI translation accuracy confidence falls below 90%, a feature to bring up human oversight.
 
+OKR 2:
 
 Safeguard 1:
 
@@ -254,16 +255,11 @@ Safeguard 2:
 
 To protect the data on another deeper level we will have those who specialize in cybersecurity and encryption help protect the data we store from users. We can also have outside companies who specialize in data privacy such as Deloitte [2] evaluate the methods the encryptors use.  We can measure its effectiveness by the outside company’s report on how effective it is.
 
-Okr 2:
+Okr 3:
 
 1. To make sure we get proper feedback/surveys distributed make sure satisfaction surveys are accessible to a wide variety to ensure representation 
 across different demographics, such as range of ages, tech-savvy, income levels, physical disabilities
 2. Distribute through email, app, mail, and phone interview, where we want at least 30-40% responses from older folks and nonurban areas
 Also work with organizations that support those with disabilities such as those who are mute/ deaf, to distribute surveys and get feedback non- 
 digitally to make sure we get feedback from those in this area
-
-
-
-
-
 
