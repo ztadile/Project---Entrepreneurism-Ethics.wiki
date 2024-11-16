@@ -75,34 +75,35 @@ Measurable Outcomes and Experimentation:
 
 -**Translation Accuracy Rate:**
 
-    -Metric: Achieve a minimum of 90% accuracy in sign language translations during user testing.
-    Experiment: Conduct user testing with at least 500 participants from the target demographic, analyzing translation outputs for accuracy. Feedback 
-    will be collected to identify specific translation errors and areas for enhancement.
-    Error Rate Analysis:
+Metric: Achieve a minimum of 90% accuracy in sign language translations during user testing.
+Experiment: Conduct user testing with at least 500 participants from the target demographic, analyzing translation outputs for accuracy. Feedback 
+will be collected to identify specific translation errors and areas for enhancement.
+Error Rate Analysis:
 
-    -Metric: Maintain an error rate of less than 10% across all translations.
-    Experiment: Categorize errors into types (e.g., omission, mistranslation) during user testing. Implement iterative testing phases to refine 
-    algorithms based on identified error patterns, tracking improvements after each iteration.
-    User Satisfaction Score:
+Metric: Maintain an error rate of less than 10% across all translations.
+Experiment: Categorize errors into types (e.g., omission, mistranslation) during user testing. Implement iterative testing phases to refine 
+algorithms based on identified error patterns, tracking improvements after each iteration.
+User Satisfaction Score:
 
-    -Metric: Achieve a user satisfaction score of 90% or higher regarding translation accuracy in post-testing surveys.
-    Experiment: Conduct follow-up surveys with participants after testing sessions to assess their satisfaction with translation accuracy. Questions may 
-    include:
-    "On a scale of 1-10, how accurate did you find the translations?"
-    "How well did the translations meet your communication needs?" (Very well/Somewhat well/Not well)
+Metric: Achieve a user satisfaction score of 90% or higher regarding translation accuracy in post-testing surveys.
+Experiment: Conduct follow-up surveys with participants after testing sessions to assess their satisfaction with translation accuracy. Questions may 
+include:
+  "On a scale of 1-10, how accurate did you find the translations?"
+  "How well did the translations meet your communication needs?" (Very well/Somewhat well/Not well)
 
-   -** Feedback Implementation Rate:**
+-** Feedback Implementation Rate:**
 
-    -Metric: Implement at least 75% of actionable feedback received from user testing sessions.
-    -Experiment: Create a feedback loop where users can submit suggestions for improvement. Track the number of changes made based on this feedback and 
-    -assess their impact on translation accuracy in subsequent testing phases.
-    -Demographic Representation in Testing:
+-Metric: Implement at least 75% of actionable feedback received from user testing sessions.
+-Experiment: Create a feedback loop where users can submit suggestions for improvement. Track the number of changes made based on this feedback and 
+-assess their impact on translation accuracy in subsequent testing phases.
 
-    -Metric: Ensure that at least 30% of user testing participants represent diverse backgrounds (age, ethnicity, sign language proficiency).
-    -Experiment: Actively recruit participants from various demographics to ensure comprehensive feedback on translation accuracy and usability, which 
-    -will inform adjustments to the platform to better serve all users.
-    -By focusing on these measurable outcomes and experiments, SignaLens will be able to enhance the accuracy of its sign language translation feature, 
-    -thereby improving user experience and fostering trust among its diverse user base.
+-Demographic Representation in Testing:
+
+-Metric: Ensure that at least 30% of user testing participants represent diverse backgrounds (age, ethnicity, sign language proficiency).
+-Experiment: Actively recruit participants from various demographics to ensure comprehensive feedback on translation accuracy and usability, which 
+will inform adjustments to the platform to better serve all users.
+-By focusing on these measurable outcomes and experiments, SignaLens will be able to enhance the accuracy of its sign language translation feature, 
+thereby improving user experience and fostering trust among its diverse user base.
 
       
 **Okr 2 User Privacy, Freedom of Communication, Data Sovereignty**
