@@ -91,6 +91,8 @@ Metric: Ensure that at least 30% of user testing participants represent diverse 
 Experiment: Actively recruit participants from various demographics to ensure comprehensive feedback on translation accuracy and usability, which will inform adjustments to the platform to better serve all users.
 By focusing on these measurable outcomes and experiments, SignaLens will be able to enhance the accuracy of its sign language translation feature, thereby improving user experience and fostering trust among its diverse user base.
 
+***
+
       
 Okr 2 User Privacy, Freedom of Communication, Data Sovereignty
 
