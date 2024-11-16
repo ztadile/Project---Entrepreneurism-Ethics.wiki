@@ -71,9 +71,9 @@ OKR 1: Achieve a minimum of 90% accuracy in sign language translation within the
 
 Translation Accuracy Monitoring: Regular assessments of translation accuracy through user testing sessions, focusing on the percentage of correct translations compared to total attempts. This metric is crucial for ensuring the tool's effectiveness in facilitating communication for users who are deaf or hard of hearing. Stakeholder engagement will include feedback from end-users, educators, and organizations serving the deaf community, as their insights will be vital for refining the translation algorithms. The relationship between developers and users will be collaborative, where user feedback drives continuous improvement of the platform, fostering a sense of trust and satisfaction among the diverse user demographic.
 
-    ##Measurable Outcomes and Experimentation:
+Measurable Outcomes and Experimentation:
 
-    -**Translation Accuracy Rate:**
+-**Translation Accuracy Rate:**
 
     -Metric: Achieve a minimum of 90% accuracy in sign language translations during user testing.
     Experiment: Conduct user testing with at least 500 participants from the target demographic, analyzing translation outputs for accuracy. Feedback 
@@ -103,8 +103,6 @@ Translation Accuracy Monitoring: Regular assessments of translation accuracy thr
     -will inform adjustments to the platform to better serve all users.
     -By focusing on these measurable outcomes and experiments, SignaLens will be able to enhance the accuracy of its sign language translation feature, 
     -thereby improving user experience and fostering trust among its diverse user base.
-
-***
 
       
 **Okr 2 User Privacy, Freedom of Communication, Data Sovereignty**
