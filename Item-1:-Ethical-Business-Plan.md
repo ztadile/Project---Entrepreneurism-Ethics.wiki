@@ -25,8 +25,14 @@ computations are performed and stored locally on the device, ensuring immediate 
 **C.1: OKRs (Objectives and Key Results)**
 
 Objective 1: Achieve a minimum of 90% accuracy in sign language translation within the first year.
-* Key Result 1: Conduct user testing with at least 500 participants from the target demographic.
-* Key Result 2: Implement feedback loops to refine the AI algorithms based on real-world usage.
+
+Key Result 1: Conduct bi-monthly user feedback surveys with at least 1,000 participants to gather insights on their experience.
+Key Result 2: Implement feedback loops to refine the AI algorithms based on real-world usage.
+Key Result 3: Host quarterly focus groups with users to discuss their needs and suggestions for improvement.
+
+This objective emphasizes the importance of user experience for individuals who are deaf or hard of hearing, ensuring that SignaLens effectively meets their communication needs. By actively engaging with users and incorporating their feedback, the platform can foster trust and enhance accessibility. Key stakeholders include the end-users, their families, educators, and organizations advocating for disability rights, all of whom contribute to the platform's development and acceptance.
+
+
 
 
 Objective 2: Ensure user privacy and data security compliance with industry standards by the end of the second year.
@@ -41,16 +47,52 @@ Objective 3: Increase user adoption to 10,000 active users within the first 18 m
 * Key Result 1: Launch a marketing campaign targeting communities of individuals with hearing and speech impairments.
 * Key Result 2: Partner with at least 5 organizations that serve these communities for outreach and education.
 
+> One key milestone goal for SignaLens is to achieve a user satisfaction rating of 90% within the first year of deployment. This OKR focuses on enhancing the user experience for individuals who are deaf or hard of hearing, ensuring that the technology is accessible and meets their communication needs effectively. Stakeholders include the end-users (individuals with hearing impairments), their families, educators, and employers. Additionally, organizations advocating for the rights of individuals with disabilities are crucial stakeholders, as they can influence product development and acceptance.
+
+The demographics of our customer base vary widely, including individuals from different income levels, races, and genders. Many users may come from lower-income backgrounds, relying on affordable technology to improve their communication abilities. The relationship between stakeholders is collaborative; users provide feedback that informs product improvements, while organizations advocate for accessibility and inclusivity.
+
+
 
 **C.2: Metrics**
 
-Okr 1 translation accuracy
+OKR 1 Translation Accuracy:
 
--get 95% accuracy in real-time sign language translation measured by Benchmark testing, testing the AI system on sign language gestures as well as 
+Achieve 95% accuracy in real-time sign language translation measured by Benchmark testing, testing the AI system on sign language gestures as well as 
 lip reading from different regions and demographics, comparing the ai translation to what’s correct as well as translations humans verify, where it 
 will be successful if we achieve at least 95 percent from benchmark and user feedback after a couple of thousand translations.
 
-Okr 2 user privacy, freedom of communication, data sovereignty
+OKR 1: Achieve a minimum of 90% accuracy in sign language translation within the first year.
+
+Translation Accuracy Monitoring: Regular assessments of translation accuracy through user testing sessions, focusing on the percentage of correct translations compared to total attempts. This metric is crucial for ensuring the tool's effectiveness in facilitating communication for users who are deaf or hard of hearing. Stakeholder engagement will include feedback from end-users, educators, and organizations serving the deaf community, as their insights will be vital for refining the translation algorithms. The relationship between developers and users will be collaborative, where user feedback drives continuous improvement of the platform, fostering a sense of trust and satisfaction among the diverse user demographic.
+
+Measurable Outcomes and Experimentation:
+
+Translation Accuracy Rate:
+
+Metric: Achieve a minimum of 90% accuracy in sign language translations during user testing.
+Experiment: Conduct user testing with at least 500 participants from the target demographic, analyzing translation outputs for accuracy. Feedback will be collected to identify specific translation errors and areas for enhancement.
+Error Rate Analysis:
+
+Metric: Maintain an error rate of less than 10% across all translations.
+Experiment: Categorize errors into types (e.g., omission, mistranslation) during user testing. Implement iterative testing phases to refine algorithms based on identified error patterns, tracking improvements after each iteration.
+User Satisfaction Score:
+
+Metric: Achieve a user satisfaction score of 90% or higher regarding translation accuracy in post-testing surveys.
+Experiment: Conduct follow-up surveys with participants after testing sessions to assess their satisfaction with translation accuracy. Questions may include:
+"On a scale of 1-10, how accurate did you find the translations?"
+"How well did the translations meet your communication needs?" (Very well/Somewhat well/Not well)
+Feedback Implementation Rate:
+
+Metric: Implement at least 75% of actionable feedback received from user testing sessions.
+Experiment: Create a feedback loop where users can submit suggestions for improvement. Track the number of changes made based on this feedback and assess their impact on translation accuracy in subsequent testing phases.
+Demographic Representation in Testing:
+
+Metric: Ensure that at least 30% of user testing participants represent diverse backgrounds (age, ethnicity, sign language proficiency).
+Experiment: Actively recruit participants from various demographics to ensure comprehensive feedback on translation accuracy and usability, which will inform adjustments to the platform to better serve all users.
+By focusing on these measurable outcomes and experiments, SignaLens will be able to enhance the accuracy of its sign language translation feature, thereby improving user experience and fostering trust among its diverse user base.
+
+      
+Okr 2 User Privacy, Freedom of Communication, Data Sovereignty
 
 -Privacy compliance: regular checks by outside companies, that check the encryption process and evaluate it, from those regular checks the outside 
 company reports to SignaLens if it complies and what can be better/improved, it is successful if the report comes back as passing. SignaLens metrics for privacy and security will involve continuous stakeholder engagement, particularly with businesses, enterprises, healthcare providers, and educational institutions that may implement the tool to facilitate communication with deaf and hard-of-hearing individuals. This customer base places high value on data security, as sensitive information must be shared across channels with assurance of privacy protection. Additionally, cloud service providers, such as Google Cloud, contribute to storing and processing data, and partnerships with such services demand close attention to data management standards. Relationships between stakeholders are strengthened through these compliance efforts, as users and developers share feedback to improve the platform’s capabilities and data handling. Governments and companies maintain a complementary relationship where regulatory bodies enforce user data privacy rules, while SignaLens remains committed to transparency and compliance. In this way, the platform caters to a diverse demographic of users with various communication needs and varied income levels, from diverse racial and ethnic backgrounds, and organizations looking to enhance inclusive communication for users with speech and hearing impairments.
@@ -109,25 +151,72 @@ To gauge the effectiveness of user privacy and data protection efforts, SignaLen
                options provided for your data?"
 
 
-Okr 3 user satisfaction
+OKR 3 User Satisfaction:
 
--Getting at least 80 percent will be measured through customer feedback surveys: After 3, 6, and 12 months of product usage, we send customers a 
+Getting at least 80 percent will be measured through customer feedback surveys: After 3, 6, and 12 months of product usage, we send customers a 
 satisfaction survey through app, sms, email, social media, website/customer portal, or paper surveys. These surveys will ask the user to rate their 
 experience through areas such as how easy it is to use, translation accuracy, how they like the layout, customer support, and even what they 
 recommend. We want at least 80 percent satisfaction for it to be considered successful.
 
+Ethical Compliance Monitoring: Regular assessments of ethical safeguards implemented within the platform to ensure user privacy and data integrity. This metric is crucial for maintaining user trust and protecting sensitive information across various stakeholders, including educators, advocacy organizations, and the company itself. Stakeholder engagement will involve collaboration with advocacy groups and educators to ensure that their concerns are addressed and that ethical standards are upheld. The relationship between SignaLens and its stakeholders is built on transparency and accountability, fostering confidence in the platform’s commitment to ethical practices.
+
+Measurable Outcomes and Experimentation:
+
+User Consent and Transparency Implementation:
+
+Metric: Achieve 100% user consent prior to data collection, with clear documentation of consent practices.
+Experiment: Develop and distribute user consent forms that clearly outline data collection practices. Monitor the percentage of users who provide consent and conduct follow-up surveys to assess their understanding of the terms.
+Real-Time Monitoring Indicators Effectiveness:
+
+Metric: Ensure that at least 90% of users report awareness of data processing activities through visual and auditory indicators.
+Experiment: Conduct usability testing with a sample of 200 users to evaluate their awareness of the device's active translation or recording status. Gather feedback through surveys asking if the indicators were clear and effective.
+Diverse Data Collection Compliance:
+
+Metric: Ensure that at least 30% of training data comes from diverse demographic groups to prevent bias in AI language processing.
+Experiment: Establish guidelines for data collection that require participation from various demographics. Monitor and report on the diversity of the training data set, making adjustments as necessary to meet the target.
+Regular Audits and Feedback Loop Implementation:
+
+Metric: Conduct bi-annual audits of data usage, achieving a 100% compliance rate with privacy standards.
+Experiment: Collaborate with advocacy organizations to perform audits, documenting findings and addressing any concerns raised. Implement feedback loops where stakeholders can provide input on data usage practices, measuring the responsiveness of the company to these concerns.
+Stakeholder Engagement Satisfaction:
+
+Metric: Achieve a satisfaction rate of 85% or higher among stakeholders (including educators and advocacy organizations) regarding the ethical safeguards in place.
+Experiment: Conduct annual surveys with stakeholders to assess their satisfaction with SignaLens' commitment to ethical data practices. Questions may include:
+"On a scale of 1-10, how satisfied are you with the transparency of data handling practices?"
+"Do you feel that your concerns regarding user privacy are adequately addressed?" (Yes/No)
+By focusing on these measurable outcomes and experiments, SignaLens will ensure that ethical safeguards are effectively implemented, thereby enhancing user trust and safeguarding sensitive data across its diverse stakeholder base.
+
 
 **C.3: Ethical Impacts/Issues**
 
-Okr 1 
+OKR 1: 
 
 -The AI/machine learning used to interpret sign language and lip reading could be biased if it is not taking data from a diverse standpoint, such as 
 different regions, dialects, age groups, the accuracy for those who are older, non-standard sign language users, those with disabilities will not be 
 as accurate, all leading to miscommunication/exclusion of groups. Another ethical impact/issue would be reliance on AI believing it is 100% accurate 
 since it can make mistakes misunderstandings/ misinterpretations can occur, and in a worst-case scenario in an emergency all misleading from 
-inaccurate communication
+inaccurate communication.
 
-Okr 2
+Ethical Issues for OKR 1: Achieve a minimum of 90% accuracy in sign language translation within the first year.
+
+Bias in AI/Machine Learning Models:
+
+The AI and machine learning algorithms used to interpret sign language and lip reading may exhibit bias if the training data does not encompass a diverse range of users. This includes variations in regional dialects, age groups, and specific communication styles, such as those used by individuals with disabilities or non-standard sign language users. If the algorithm is primarily trained on data from a homogenous group, it may lead to inaccuracies in translation for underrepresented demographics, resulting in miscommunication and exclusion of certain groups. This bias can perpetuate inequalities and limit the effectiveness of the technology for all users.
+Risk of Overreliance on AI Accuracy:
+
+Users may develop an overreliance on the AI's capabilities, believing it to be 100% accurate. This misconception can lead to significant misunderstandings and misinterpretations, especially in critical situations. For example, in emergency scenarios where precise communication is essential, inaccuracies could result in dire consequences. The ethical issue lies in ensuring that users are adequately informed about the limitations of the technology and are encouraged to use it as a supportive tool rather than a definitive solution.
+Exclusion of Non-Standard Users:
+
+Individuals who use non-standard forms of sign language or have unique communication needs may find themselves excluded if the AI is not designed to accommodate their specific styles. This exclusion can further marginalize already vulnerable groups, leading to feelings of isolation and frustration. It raises ethical concerns about the inclusivity of the technology and the responsibility of developers to create solutions that cater to a wide range of users.
+Impact on Communication Preferences:
+
+The reliance on AI for translation may inadvertently undermine users’ preferences for direct communication methods, such as human interpreters or personal interactions. This shift could diminish the value of human connection and understanding in communication, particularly for individuals who may prefer or require more nuanced interactions that AI cannot replicate. Ethical considerations must include respecting user preferences and the potential implications of prioritizing technology over human interaction.
+Transparency in Limitations and Capabilities:
+
+A lack of transparency regarding the limitations and capabilities of the AI system can lead to ethical dilemmas. Users must be informed about the potential for errors and the contexts in which the technology may struggle to provide accurate translations. Failure to communicate these limitations can result in a false sense of security, potentially leading to harmful outcomes in critical situations where accurate communication is paramount.
+By addressing these ethical issues, SignaLens can work towards developing a more inclusive, accurate, and reliable sign language translation tool that respects the diverse needs of its users while mitigating potential risks associated with AI reliance.
+
+OKR 2:
 -The ethical issues this can bring would be issues regarding transparency since users may not understand how their data is protected, or if 
 protected at all, or it can completely lower the user's guard making them believe their data is a hundred percent always protected without a worry.
 > The real world computer ethics case of the proposed WeChat Ban[3] initiated by the Trump administration in 2020 portrays the ethical issue of user data and privacy, “The Trump Administration has argued that WeChat, which is owned by Chinese company Tencent, is a national security risk because the Chinese government can use the app to disseminate propaganda and steal private data from users” [4]. This shows how they were concerned that WeChat could allow the Chinese government to access user data, therefore threatening the user data and privacy of American citizens. This situation depicts the ethical question of user data and how it is to be handled, as well as who controls it.
@@ -225,16 +314,38 @@ protected at all, or it can completely lower the user's guard making them believ
  
 
 
-Okr 3
+OKR 3:
 
 -The surveys may be biased since if the surveys are only sent to those who are familiar with new technology, their feedback does not represent any 
 of those who are not familiar with the new technology, such as older people or those with not much experience in technology, or those with 
 disabilities. Such a narrow scope will be biased and not inclusive/get proper feedback. Not sending enough surveys as well.
 
+Potential ethical issues related to this OKR include privacy concerns regarding data collection and the risk of miscommunication. For instance, if the AI misinterprets sign language or lip movements, it could lead to misunderstandings that affect personal and professional interactions. Drawing parallels to the WeChat Ban case, where national security and privacy concerns were at the forefront, SignaLens must navigate similar challenges regarding user data handling and transparency. As noted in the WeChat case, the lack of evidence for misuse does not eliminate public concern over data privacy [[3](https://www.thewrap.com/judge-blocks-trumps-wechat-download-ban/)].
+
+Bias in Survey Distribution:
+
+If surveys designed to gauge user satisfaction and gather feedback are only sent to individuals who are already familiar with technology, the resulting data will likely reflect the perspectives of a narrow demographic. This bias can lead to skewed insights that do not accurately represent the experiences and needs of users who may be less technologically savvy, such as older adults, individuals with disabilities, or those who are new to digital communication tools. By failing to include a diverse range of participants, SignaLens risks overlooking critical feedback that could enhance the platform's accessibility and usability for all potential users.
+Inadequate Sample Size:
+
+Sending out a limited number of surveys may also compromise the validity of the feedback collected. A small sample size can lead to unrepresentative results, making it difficult to draw meaningful conclusions about user satisfaction and areas for improvement. This lack of robust data can hinder the development of features that genuinely meet the needs of a broader audience, ultimately impacting user adoption and satisfaction.
+Privacy Concerns Related to Data Collection:
+
+The collection of user feedback through surveys raises ethical concerns regarding privacy and data security. Users may be apprehensive about how their responses will be stored, used, and shared. If the data collection process lacks transparency or does not adequately inform users about their rights regarding their data, it could lead to distrust and reluctance to participate in feedback initiatives. SignaLens must ensure that it adheres to strict privacy standards and communicates clearly with users about data handling practices to foster trust.
+Risk of Miscommunication:
+
+The potential for AI misinterpretation of sign language or lip movements poses significant ethical challenges. Miscommunication can lead to misunderstandings that affect both personal and professional interactions. For instance, if a user relies on the AI for critical communications and the translation is inaccurate, it could result in serious consequences, such as misinterpretations in a workplace setting or misunderstandings in personal relationships. Ensuring that the AI is trained effectively to minimize errors is essential to prevent these ethical dilemmas.
+Navigating Public Concerns Over Data Privacy:
+
+Drawing parallels to cases like the WeChat Ban, SignaLens must navigate the complex landscape of user data handling and public perception of privacy risks. Even in the absence of evidence for misuse, public concern over data privacy can significantly impact user adoption. If users feel that their data may be at risk or mishandled, they may be less inclined to adopt the platform. It is crucial for SignaLens to establish robust data protection measures and transparent communication strategies to alleviate these concerns.
+Inclusivity in Feedback Mechanisms:
+
+Ethical considerations must also extend to the inclusivity of feedback mechanisms. The platform should ensure that feedback opportunities are accessible to all users, including those with disabilities or those who may require alternative communication methods. This inclusivity will not only enhance the quality of feedback but also demonstrate SignaLens' commitment to serving a diverse user base.
+By addressing these ethical impacts and issues, SignaLens can create a more inclusive and trustworthy platform that prioritizes user satisfaction while safeguarding privacy and ensuring effective communication. This approach will ultimately contribute to higher user adoption and a more positive overall experience for all stakeholders involved.
+
 
 **C.4: Ethical Safeguards**
 
-Okr 1:
+OKR 1:
  
 1. Have diverse training data, use training datasets that include sign languages from many different regions, dialects, and demographics such as age 
 gender, and disability status. As well as the same for lip reading, how each different region, dialect, and demographic speak to create a broad, and 
@@ -256,7 +367,7 @@ Safeguard 2:
 
 To protect the data on another deeper level we will have those who specialize in cybersecurity and encryption help protect the data we store from users. We can also have outside companies who specialize in data privacy such as Deloitte [2] evaluate the methods the encryptors use.  We can measure its effectiveness by the outside company’s report on how effective it is.
 
-Okr 3:
+OKR 3:
 
 1. To make sure we get proper feedback/surveys distributed make sure satisfaction surveys are accessible to a wide variety to ensure representation 
 across different demographics, such as range of ages, tech-savvy, income levels, physical disabilities
