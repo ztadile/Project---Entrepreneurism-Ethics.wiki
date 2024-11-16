@@ -30,7 +30,7 @@ Key Result 1: Conduct bi-monthly user feedback surveys with at least 1,000 parti
 Key Result 2: Implement feedback loops to refine the AI algorithms based on real-world usage.
 Key Result 3: Host quarterly focus groups with users to discuss their needs and suggestions for improvement.
 
-This objective emphasizes the importance of user experience for individuals who are deaf or hard of hearing, ensuring that SignaLens effectively meets their communication needs. By actively engaging with users and incorporating their feedback, the platform can foster trust and enhance accessibility. Key stakeholders include the end-users, their families, educators, and organizations advocating for disability rights, all of whom contribute to the platform's development and acceptance.
+> This objective emphasizes the importance of user experience for individuals who are deaf or hard of hearing, ensuring that SignaLens effectively meets their communication needs. By actively engaging with users and incorporating their feedback, the platform can foster trust and enhance accessibility. Key stakeholders include the end-users, their families, educators, and organizations advocating for disability rights, all of whom contribute to the platform's development and acceptance.
 
 
 
