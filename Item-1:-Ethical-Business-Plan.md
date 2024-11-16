@@ -219,6 +219,8 @@ inaccurate communication.
 
 Ethical Issues for OKR 1: Achieve a minimum of 90% accuracy in sign language translation within the first year.
 
+![OKR 1 risk table](https://photos.fife.usercontent.google.com/pw/AP1GczNMadKgoMPLaJp4OeJX_q-TtRglmRqahR7lIydqrT6YkRIZAsVvJNl_Og=w939-h822-s-no-gm?authuser=0)
+
 Bias in AI/Machine Learning Models:
 
 The AI and machine learning algorithms used to interpret sign language and lip reading may exhibit bias if the training data does not encompass a diverse range of users. This includes variations in regional dialects, age groups, and specific communication styles, such as those used by individuals with disabilities or non-standard sign language users. If the algorithm is primarily trained on data from a homogenous group, it may lead to inaccuracies in translation for underrepresented demographics, resulting in miscommunication and exclusion of certain groups. This bias can perpetuate inequalities and limit the effectiveness of the technology for all users.
@@ -240,6 +242,8 @@ OKR 2:
 -The ethical issues this can bring would be issues regarding transparency since users may not understand how their data is protected, or if 
 protected at all, or it can completely lower the user's guard making them believe their data is a hundred percent always protected without a worry.
 > The real world computer ethics case of the proposed WeChat Ban[3] initiated by the Trump administration in 2020 portrays the ethical issue of user data and privacy, “The Trump Administration has argued that WeChat, which is owned by Chinese company Tencent, is a national security risk because the Chinese government can use the app to disseminate propaganda and steal private data from users” [4]. This shows how they were concerned that WeChat could allow the Chinese government to access user data, therefore threatening the user data and privacy of American citizens. This situation depicts the ethical question of user data and how it is to be handled, as well as who controls it.
+
+
 
 > A major potential ethical impact could come up from using SignaLens is related to the WeChat ban and the how the user data privacy and control is handled, since the smart glasses utilizes a camera, microphone, and ai lip tracking features, it will collect sensitive user data like audio, video, personal conversations of people who have no idea.
 
@@ -341,6 +345,8 @@ of those who are not familiar with the new technology, such as older people or t
 disabilities. Such a narrow scope will be biased and not inclusive/get proper feedback. Not sending enough surveys as well.
 
 Potential ethical issues related to this OKR include privacy concerns regarding data collection and the risk of miscommunication. For instance, if the AI misinterprets sign language or lip movements, it could lead to misunderstandings that affect personal and professional interactions. Drawing parallels to the WeChat Ban case, where national security and privacy concerns were at the forefront, SignaLens must navigate similar challenges regarding user data handling and transparency. As noted in the WeChat case, the lack of evidence for misuse does not eliminate public concern over data privacy [[3](https://www.thewrap.com/judge-blocks-trumps-wechat-download-ban/)].
+
+![OKR 3 risk table](https://photos.fife.usercontent.google.com/pw/AP1GczNgf2TroSoEIZZMZB7VM3HbiHU6UyGZ0_H48Wj4VOIjgIHn9uKAfvoKhQ=w656-h214-s-no-gm?authuser=0)
 
 Bias in Survey Distribution:
 
