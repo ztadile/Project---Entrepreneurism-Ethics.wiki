@@ -69,38 +69,38 @@ OKR 1: Achieve a minimum of 90% accuracy in sign language translation within the
 
 Translation Accuracy Monitoring: Regular assessments of translation accuracy through user testing sessions, focusing on the percentage of correct translations compared to total attempts. This metric is crucial for ensuring the tool's effectiveness in facilitating communication for users who are deaf or hard of hearing. Stakeholder engagement will include feedback from end-users, educators, and organizations serving the deaf community, as their insights will be vital for refining the translation algorithms. The relationship between developers and users will be collaborative, where user feedback drives continuous improvement of the platform, fostering a sense of trust and satisfaction among the diverse user demographic.
 
-    Measurable Outcomes and Experimentation:
+    ##Measurable Outcomes and Experimentation:
 
-    **Translation Accuracy Rate:**
+    -**Translation Accuracy Rate:**
 
-    Metric: Achieve a minimum of 90% accuracy in sign language translations during user testing.
+    -Metric: Achieve a minimum of 90% accuracy in sign language translations during user testing.
     Experiment: Conduct user testing with at least 500 participants from the target demographic, analyzing translation outputs for accuracy. Feedback 
     will be collected to identify specific translation errors and areas for enhancement.
     Error Rate Analysis:
 
-    Metric: Maintain an error rate of less than 10% across all translations.
+    -Metric: Maintain an error rate of less than 10% across all translations.
     Experiment: Categorize errors into types (e.g., omission, mistranslation) during user testing. Implement iterative testing phases to refine 
     algorithms based on identified error patterns, tracking improvements after each iteration.
     User Satisfaction Score:
 
-    Metric: Achieve a user satisfaction score of 90% or higher regarding translation accuracy in post-testing surveys.
+    -Metric: Achieve a user satisfaction score of 90% or higher regarding translation accuracy in post-testing surveys.
     Experiment: Conduct follow-up surveys with participants after testing sessions to assess their satisfaction with translation accuracy. Questions may 
     include:
     "On a scale of 1-10, how accurate did you find the translations?"
     "How well did the translations meet your communication needs?" (Very well/Somewhat well/Not well)
 
-   ** Feedback Implementation Rate:**
+   -** Feedback Implementation Rate:**
 
-    Metric: Implement at least 75% of actionable feedback received from user testing sessions.
-    Experiment: Create a feedback loop where users can submit suggestions for improvement. Track the number of changes made based on this feedback and 
-    assess their impact on translation accuracy in subsequent testing phases.
-    Demographic Representation in Testing:
+    -Metric: Implement at least 75% of actionable feedback received from user testing sessions.
+    -Experiment: Create a feedback loop where users can submit suggestions for improvement. Track the number of changes made based on this feedback and 
+    -assess their impact on translation accuracy in subsequent testing phases.
+    -Demographic Representation in Testing:
 
-    Metric: Ensure that at least 30% of user testing participants represent diverse backgrounds (age, ethnicity, sign language proficiency).
-    Experiment: Actively recruit participants from various demographics to ensure comprehensive feedback on translation accuracy and usability, which 
-    will inform adjustments to the platform to better serve all users.
-    By focusing on these measurable outcomes and experiments, SignaLens will be able to enhance the accuracy of its sign language translation feature, 
-    thereby improving user experience and fostering trust among its diverse user base.
+    -Metric: Ensure that at least 30% of user testing participants represent diverse backgrounds (age, ethnicity, sign language proficiency).
+    -Experiment: Actively recruit participants from various demographics to ensure comprehensive feedback on translation accuracy and usability, which 
+    -will inform adjustments to the platform to better serve all users.
+    -By focusing on these measurable outcomes and experiments, SignaLens will be able to enhance the accuracy of its sign language translation feature, 
+    -thereby improving user experience and fostering trust among its diverse user base.
 
 ***
 
@@ -173,31 +173,31 @@ recommend. We want at least 80 percent satisfaction for it to be considered succ
 
 Ethical Compliance Monitoring: Regular assessments of ethical safeguards implemented within the platform to ensure user privacy and data integrity. This metric is crucial for maintaining user trust and protecting sensitive information across various stakeholders, including educators, advocacy organizations, and the company itself. Stakeholder engagement will involve collaboration with advocacy groups and educators to ensure that their concerns are addressed and that ethical standards are upheld. The relationship between SignaLens and its stakeholders is built on transparency and accountability, fostering confidence in the platform’s commitment to ethical practices.
 
-    ** Measurable Outcomes and Experimentation:**
+    -** Measurable Outcomes and Experimentation:**
 
-     **User Consent and Transparency Implementation:**
+     -**User Consent and Transparency Implementation:**
 
-     Metric: Achieve 100% user consent prior to data collection, with clear documentation of consent practices.
+     -Metric: Achieve 100% user consent prior to data collection, with clear documentation of consent practices.
      Experiment: Develop and distribute user consent forms that clearly outline data collection practices. Monitor the percentage of users who provide 
      consent and conduct follow-up surveys to assess their understanding of the terms.
      Real-Time Monitoring Indicators Effectiveness:
 
-     Metric: Ensure that at least 90% of users report awareness of data processing activities through visual and auditory indicators.
+     -Metric: Ensure that at least 90% of users report awareness of data processing activities through visual and auditory indicators.
      Experiment: Conduct usability testing with a sample of 200 users to evaluate their awareness of the device's active translation or recording status. 
      Gather feedback through surveys asking if the indicators were clear and effective.
      Diverse Data Collection Compliance:
 
-     Metric: Ensure that at least 30% of training data comes from diverse demographic groups to prevent bias in AI language processing.
+     -Metric: Ensure that at least 30% of training data comes from diverse demographic groups to prevent bias in AI language processing.
      Experiment: Establish guidelines for data collection that require participation from various demographics. Monitor and report on the diversity of 
      the training data set, making adjustments as necessary to meet the target.
      Regular Audits and Feedback Loop Implementation:
 
-     Metric: Conduct bi-annual audits of data usage, achieving a 100% compliance rate with privacy standards.
+     -Metric: Conduct bi-annual audits of data usage, achieving a 100% compliance rate with privacy standards.
      Experiment: Collaborate with advocacy organizations to perform audits, documenting findings and addressing any concerns raised. Implement feedback 
      loops where stakeholders can provide input on data usage practices, measuring the responsiveness of the company to these concerns.
      Stakeholder Engagement Satisfaction:
 
-     Metric: Achieve a satisfaction rate of 85% or higher among stakeholders (including educators and advocacy organizations) regarding the ethical 
+     -Metric: Achieve a satisfaction rate of 85% or higher among stakeholders (including educators and advocacy organizations) regarding the ethical 
      safeguards in place.
      Experiment: Conduct annual surveys with stakeholders to assess their satisfaction with SignaLens' commitment to ethical data practices. Questions 
      may include:
