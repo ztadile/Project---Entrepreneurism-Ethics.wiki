@@ -8,6 +8,8 @@ Created by Brian Ha and Eli Datz
 SignaLens is an innovative wearable technology designed to bridge communication gaps for individuals who are deaf, mute, or hard of hearing. By
 leveraging advanced AI and machine learning, these smart glasses interpret sign language and lip movements, converting them into spoken words through integrated speakers or displaying the translation as text on the lenses. The target user demographic includes individuals with varying levels of hearing impairment, their families, educators, and employers who interact with them. In terms of computation and data storage, smaller and simpler data and
 computations are performed and stored locally on the device, ensuring immediate responsiveness and user privacy. In contrast, larger datasets and more complex computations are processed and stored via cloud services, allowing for enhanced functionality and continuous learning of the AI algorithms while maintaining secure data handling practices.
+***
+
 
 ### B. Long Term Vision Statement
 
@@ -18,6 +20,8 @@ computations are performed and stored locally on the device, ensuring immediate 
 **Key Questions:**
 * What steps can we take to maintain user privacy and data sovereignty while also meeting global compliance standards?
 * How can we measure and improve the product's impact on users’ everyday communication, ensuring it truly enhances accessibility?
+***
+
 
 
 ### C. Strategy with Ethical Impacts AND Ethical Safeguards
@@ -65,52 +69,59 @@ OKR 1: Achieve a minimum of 90% accuracy in sign language translation within the
 
 Translation Accuracy Monitoring: Regular assessments of translation accuracy through user testing sessions, focusing on the percentage of correct translations compared to total attempts. This metric is crucial for ensuring the tool's effectiveness in facilitating communication for users who are deaf or hard of hearing. Stakeholder engagement will include feedback from end-users, educators, and organizations serving the deaf community, as their insights will be vital for refining the translation algorithms. The relationship between developers and users will be collaborative, where user feedback drives continuous improvement of the platform, fostering a sense of trust and satisfaction among the diverse user demographic.
 
-Measurable Outcomes and Experimentation:
+    Measurable Outcomes and Experimentation:
 
-Translation Accuracy Rate:
+    **Translation Accuracy Rate:**
 
-Metric: Achieve a minimum of 90% accuracy in sign language translations during user testing.
-Experiment: Conduct user testing with at least 500 participants from the target demographic, analyzing translation outputs for accuracy. Feedback will be collected to identify specific translation errors and areas for enhancement.
-Error Rate Analysis:
+    Metric: Achieve a minimum of 90% accuracy in sign language translations during user testing.
+    Experiment: Conduct user testing with at least 500 participants from the target demographic, analyzing translation outputs for accuracy. Feedback 
+    will be collected to identify specific translation errors and areas for enhancement.
+    Error Rate Analysis:
 
-Metric: Maintain an error rate of less than 10% across all translations.
-Experiment: Categorize errors into types (e.g., omission, mistranslation) during user testing. Implement iterative testing phases to refine algorithms based on identified error patterns, tracking improvements after each iteration.
-User Satisfaction Score:
+    Metric: Maintain an error rate of less than 10% across all translations.
+    Experiment: Categorize errors into types (e.g., omission, mistranslation) during user testing. Implement iterative testing phases to refine 
+    algorithms based on identified error patterns, tracking improvements after each iteration.
+    User Satisfaction Score:
 
-Metric: Achieve a user satisfaction score of 90% or higher regarding translation accuracy in post-testing surveys.
-Experiment: Conduct follow-up surveys with participants after testing sessions to assess their satisfaction with translation accuracy. Questions may include:
-"On a scale of 1-10, how accurate did you find the translations?"
-"How well did the translations meet your communication needs?" (Very well/Somewhat well/Not well)
-Feedback Implementation Rate:
+    Metric: Achieve a user satisfaction score of 90% or higher regarding translation accuracy in post-testing surveys.
+    Experiment: Conduct follow-up surveys with participants after testing sessions to assess their satisfaction with translation accuracy. Questions may 
+    include:
+    "On a scale of 1-10, how accurate did you find the translations?"
+    "How well did the translations meet your communication needs?" (Very well/Somewhat well/Not well)
 
-Metric: Implement at least 75% of actionable feedback received from user testing sessions.
-Experiment: Create a feedback loop where users can submit suggestions for improvement. Track the number of changes made based on this feedback and assess their impact on translation accuracy in subsequent testing phases.
-Demographic Representation in Testing:
+   ** Feedback Implementation Rate:**
 
-Metric: Ensure that at least 30% of user testing participants represent diverse backgrounds (age, ethnicity, sign language proficiency).
-Experiment: Actively recruit participants from various demographics to ensure comprehensive feedback on translation accuracy and usability, which will inform adjustments to the platform to better serve all users.
-By focusing on these measurable outcomes and experiments, SignaLens will be able to enhance the accuracy of its sign language translation feature, thereby improving user experience and fostering trust among its diverse user base.
+    Metric: Implement at least 75% of actionable feedback received from user testing sessions.
+    Experiment: Create a feedback loop where users can submit suggestions for improvement. Track the number of changes made based on this feedback and 
+    assess their impact on translation accuracy in subsequent testing phases.
+    Demographic Representation in Testing:
+
+    Metric: Ensure that at least 30% of user testing participants represent diverse backgrounds (age, ethnicity, sign language proficiency).
+    Experiment: Actively recruit participants from various demographics to ensure comprehensive feedback on translation accuracy and usability, which 
+    will inform adjustments to the platform to better serve all users.
+    By focusing on these measurable outcomes and experiments, SignaLens will be able to enhance the accuracy of its sign language translation feature, 
+    thereby improving user experience and fostering trust among its diverse user base.
 
 ***
 
       
-Okr 2 User Privacy, Freedom of Communication, Data Sovereignty
+**Okr 2 User Privacy, Freedom of Communication, Data Sovereignty**
 
 -Privacy compliance: regular checks by outside companies, that check the encryption process and evaluate it, from those regular checks the outside 
 company reports to SignaLens if it complies and what can be better/improved, it is successful if the report comes back as passing. SignaLens metrics for privacy and security will involve continuous stakeholder engagement, particularly with businesses, enterprises, healthcare providers, and educational institutions that may implement the tool to facilitate communication with deaf and hard-of-hearing individuals. This customer base places high value on data security, as sensitive information must be shared across channels with assurance of privacy protection. Additionally, cloud service providers, such as Google Cloud, contribute to storing and processing data, and partnerships with such services demand close attention to data management standards. Relationships between stakeholders are strengthened through these compliance efforts, as users and developers share feedback to improve the platform’s capabilities and data handling. Governments and companies maintain a complementary relationship where regulatory bodies enforce user data privacy rules, while SignaLens remains committed to transparency and compliance. In this way, the platform caters to a diverse demographic of users with various communication needs and varied income levels, from diverse racial and ethnic backgrounds, and organizations looking to enhance inclusive communication for users with speech and hearing impairments.
 
--Measurable Outcomes and Experimentation: 
+**-Measurable Outcomes and Experimentation: **
 
 To gauge the effectiveness of user privacy and data protection efforts, SignaLens will use a range of measurable metrics and supporting experiments, ensuring consistent alignment with compliance and user trust goals.
 
-     1. Compliance Audits and Certifications:
+     **1. Compliance Audits and Certifications:**
 
         * Metric: Achieve quarterly compliance audit success, targeting 100% pass rates by year-end.
         * Experiment: Conduct third-party audits (e.g., Deloitte[2]) every quarter to assess adherence
           to GDPR and CCPA standards. Testing will include reviewing data handling processes and privacy
           control effectiveness to ensure the platform consistently meets privacy laws for high compliance.
 
-     2. User Trust and Privacy Satisfaction Survey:
+     **2. User Trust and Privacy Satisfaction Survey:**
 
         * Metric: Reach a 90% satisfaction rate regarding privacy and data security in annual user surveys.
         * Experiment: Conduct bi-annual user surveys with a sample size of at least 300 users. Questions could 
@@ -121,7 +132,7 @@ To gauge the effectiveness of user privacy and data protection efforts, SignaLen
         2. "Would you recommend SignaLens based on its privacy features?" (Yes/No)
         3. "How well-informed do you feel about how your data is collected and used?"
 
-     3. Privacy Incident Monitoring and Reduction:
+     **3. Privacy Incident Monitoring and Reduction:**
 
         * Metric: Achieve fewer than 1% of affected users per year due to privacy-related incidents.
         * Experiment: Set up real-time tracking and regular reporting on any privacy breaches. Implement 
@@ -142,7 +153,7 @@ To gauge the effectiveness of user privacy and data protection efforts, SignaLen
              A real-time threat detection system that could flag unusual login patterns, user behavior 
              anomalies, or data access that does not follow typical usage trends.
 
-     4. User Engagement with Privacy Controls:
+     **4. User Engagement with Privacy Controls:**
 
         * Metric: Achieve a 75% usage rate of privacy controls, such as data access, modification, or deletion, 
           to ensure users are aware of and engage with data management options.
@@ -153,7 +164,7 @@ To gauge the effectiveness of user privacy and data protection efforts, SignaLen
                options provided for your data?"
 
 
-OKR 3 User Satisfaction:
+**OKR 3 User Satisfaction:**
 
 Getting at least 80 percent will be measured through customer feedback surveys: After 3, 6, and 12 months of product usage, we send customers a 
 satisfaction survey through app, sms, email, social media, website/customer portal, or paper surveys. These surveys will ask the user to rate their 
@@ -162,34 +173,41 @@ recommend. We want at least 80 percent satisfaction for it to be considered succ
 
 Ethical Compliance Monitoring: Regular assessments of ethical safeguards implemented within the platform to ensure user privacy and data integrity. This metric is crucial for maintaining user trust and protecting sensitive information across various stakeholders, including educators, advocacy organizations, and the company itself. Stakeholder engagement will involve collaboration with advocacy groups and educators to ensure that their concerns are addressed and that ethical standards are upheld. The relationship between SignaLens and its stakeholders is built on transparency and accountability, fostering confidence in the platform’s commitment to ethical practices.
 
-Measurable Outcomes and Experimentation:
+    ** Measurable Outcomes and Experimentation:**
 
-User Consent and Transparency Implementation:
+     **User Consent and Transparency Implementation:**
 
-Metric: Achieve 100% user consent prior to data collection, with clear documentation of consent practices.
-Experiment: Develop and distribute user consent forms that clearly outline data collection practices. Monitor the percentage of users who provide consent and conduct follow-up surveys to assess their understanding of the terms.
-Real-Time Monitoring Indicators Effectiveness:
+     Metric: Achieve 100% user consent prior to data collection, with clear documentation of consent practices.
+     Experiment: Develop and distribute user consent forms that clearly outline data collection practices. Monitor the percentage of users who provide 
+     consent and conduct follow-up surveys to assess their understanding of the terms.
+     Real-Time Monitoring Indicators Effectiveness:
 
-Metric: Ensure that at least 90% of users report awareness of data processing activities through visual and auditory indicators.
-Experiment: Conduct usability testing with a sample of 200 users to evaluate their awareness of the device's active translation or recording status. Gather feedback through surveys asking if the indicators were clear and effective.
-Diverse Data Collection Compliance:
+     Metric: Ensure that at least 90% of users report awareness of data processing activities through visual and auditory indicators.
+     Experiment: Conduct usability testing with a sample of 200 users to evaluate their awareness of the device's active translation or recording status. 
+     Gather feedback through surveys asking if the indicators were clear and effective.
+     Diverse Data Collection Compliance:
 
-Metric: Ensure that at least 30% of training data comes from diverse demographic groups to prevent bias in AI language processing.
-Experiment: Establish guidelines for data collection that require participation from various demographics. Monitor and report on the diversity of the training data set, making adjustments as necessary to meet the target.
-Regular Audits and Feedback Loop Implementation:
+     Metric: Ensure that at least 30% of training data comes from diverse demographic groups to prevent bias in AI language processing.
+     Experiment: Establish guidelines for data collection that require participation from various demographics. Monitor and report on the diversity of 
+     the training data set, making adjustments as necessary to meet the target.
+     Regular Audits and Feedback Loop Implementation:
 
-Metric: Conduct bi-annual audits of data usage, achieving a 100% compliance rate with privacy standards.
-Experiment: Collaborate with advocacy organizations to perform audits, documenting findings and addressing any concerns raised. Implement feedback loops where stakeholders can provide input on data usage practices, measuring the responsiveness of the company to these concerns.
-Stakeholder Engagement Satisfaction:
+     Metric: Conduct bi-annual audits of data usage, achieving a 100% compliance rate with privacy standards.
+     Experiment: Collaborate with advocacy organizations to perform audits, documenting findings and addressing any concerns raised. Implement feedback 
+     loops where stakeholders can provide input on data usage practices, measuring the responsiveness of the company to these concerns.
+     Stakeholder Engagement Satisfaction:
 
-Metric: Achieve a satisfaction rate of 85% or higher among stakeholders (including educators and advocacy organizations) regarding the ethical safeguards in place.
-Experiment: Conduct annual surveys with stakeholders to assess their satisfaction with SignaLens' commitment to ethical data practices. Questions may include:
-"On a scale of 1-10, how satisfied are you with the transparency of data handling practices?"
-"Do you feel that your concerns regarding user privacy are adequately addressed?" (Yes/No)
-By focusing on these measurable outcomes and experiments, SignaLens will ensure that ethical safeguards are effectively implemented, thereby enhancing user trust and safeguarding sensitive data across its diverse stakeholder base.
+     Metric: Achieve a satisfaction rate of 85% or higher among stakeholders (including educators and advocacy organizations) regarding the ethical 
+     safeguards in place.
+     Experiment: Conduct annual surveys with stakeholders to assess their satisfaction with SignaLens' commitment to ethical data practices. Questions 
+     may include:
+     "On a scale of 1-10, how satisfied are you with the transparency of data handling practices?"
+     "Do you feel that your concerns regarding user privacy are adequately addressed?" (Yes/No)
+      By focusing on these measurable outcomes and experiments, SignaLens will ensure that ethical safeguards are effectively implemented, thereby 
+      enhancing user trust and safeguarding sensitive data across its diverse stakeholder base.
 
 
-**C.3: Ethical Impacts/Issues**
+****C.3: Ethical Impacts/Issues****
 
 OKR 1: 
 
