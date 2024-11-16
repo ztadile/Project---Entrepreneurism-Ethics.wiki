@@ -7,3 +7,7 @@ https://whyy.org/articles/us-judge-approves-injunction-to-delay-wechat-restricti
 
 [4]J. Fuster, "Judge Blocks Trump’s WeChat Download Ban, Cites First Amendment Concerns," TheWrap, September 2020
 https://www.thewrap.com/judge-blocks-trumps-wechat-download-ban/
+
+[5] IEEE, "IEEE Code of Ethics," IEEE, June 2020. [Online]. Available: https://www.ieee.org/about/corporate/governance/p7-8.html. 
+
+[6] ACM, "ACM Code of Ethics and Professional Conduct," ACM, 2018. [Online]. Available: https://www.acm.org/code-of-ethics.
