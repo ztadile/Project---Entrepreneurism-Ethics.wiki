@@ -173,38 +173,38 @@ recommend. We want at least 80 percent satisfaction for it to be considered succ
 
 Ethical Compliance Monitoring: Regular assessments of ethical safeguards implemented within the platform to ensure user privacy and data integrity. This metric is crucial for maintaining user trust and protecting sensitive information across various stakeholders, including educators, advocacy organizations, and the company itself. Stakeholder engagement will involve collaboration with advocacy groups and educators to ensure that their concerns are addressed and that ethical standards are upheld. The relationship between SignaLens and its stakeholders is built on transparency and accountability, fostering confidence in the platform’s commitment to ethical practices.
 
-    -** Measurable Outcomes and Experimentation:**
+-** Measurable Outcomes and Experimentation:**
 
-     -**User Consent and Transparency Implementation:**
+-**User Consent and Transparency Implementation:**
 
-     -Metric: Achieve 100% user consent prior to data collection, with clear documentation of consent practices.
-     Experiment: Develop and distribute user consent forms that clearly outline data collection practices. Monitor the percentage of users who provide 
-     consent and conduct follow-up surveys to assess their understanding of the terms.
-     Real-Time Monitoring Indicators Effectiveness:
+-Metric: Achieve 100% user consent prior to data collection, with clear documentation of consent practices.
+Experiment: Develop and distribute user consent forms that clearly outline data collection practices. Monitor the percentage of users who provide 
+consent and conduct follow-up surveys to assess their understanding of the terms.
+Real-Time Monitoring Indicators Effectiveness:
 
-     -Metric: Ensure that at least 90% of users report awareness of data processing activities through visual and auditory indicators.
-     Experiment: Conduct usability testing with a sample of 200 users to evaluate their awareness of the device's active translation or recording status. 
-     Gather feedback through surveys asking if the indicators were clear and effective.
-     Diverse Data Collection Compliance:
+-Metric: Ensure that at least 90% of users report awareness of data processing activities through visual and auditory indicators.
+Experiment: Conduct usability testing with a sample of 200 users to evaluate their awareness of the device's active translation or recording status. 
+Gather feedback through surveys asking if the indicators were clear and effective.
+Diverse Data Collection Compliance:
 
-     -Metric: Ensure that at least 30% of training data comes from diverse demographic groups to prevent bias in AI language processing.
-     Experiment: Establish guidelines for data collection that require participation from various demographics. Monitor and report on the diversity of 
-     the training data set, making adjustments as necessary to meet the target.
-     Regular Audits and Feedback Loop Implementation:
+-Metric: Ensure that at least 30% of training data comes from diverse demographic groups to prevent bias in AI language processing.
+Experiment: Establish guidelines for data collection that require participation from various demographics. Monitor and report on the diversity of 
+the training data set, making adjustments as necessary to meet the target.
+Regular Audits and Feedback Loop Implementation:
 
-     -Metric: Conduct bi-annual audits of data usage, achieving a 100% compliance rate with privacy standards.
-     Experiment: Collaborate with advocacy organizations to perform audits, documenting findings and addressing any concerns raised. Implement feedback 
-     loops where stakeholders can provide input on data usage practices, measuring the responsiveness of the company to these concerns.
-     Stakeholder Engagement Satisfaction:
+-Metric: Conduct bi-annual audits of data usage, achieving a 100% compliance rate with privacy standards.
+ Experiment: Collaborate with advocacy organizations to perform audits, documenting findings and addressing any concerns raised. Implement feedback 
+ loops where stakeholders can provide input on data usage practices, measuring the responsiveness of the company to these concerns.
+ Stakeholder Engagement Satisfaction:
 
-     -Metric: Achieve a satisfaction rate of 85% or higher among stakeholders (including educators and advocacy organizations) regarding the ethical 
-     safeguards in place.
-     Experiment: Conduct annual surveys with stakeholders to assess their satisfaction with SignaLens' commitment to ethical data practices. Questions 
-     may include:
-     "On a scale of 1-10, how satisfied are you with the transparency of data handling practices?"
-     "Do you feel that your concerns regarding user privacy are adequately addressed?" (Yes/No)
-      By focusing on these measurable outcomes and experiments, SignaLens will ensure that ethical safeguards are effectively implemented, thereby 
-      enhancing user trust and safeguarding sensitive data across its diverse stakeholder base.
+ -Metric: Achieve a satisfaction rate of 85% or higher among stakeholders (including educators and advocacy organizations) regarding the ethical 
+ safeguards in place.
+ Experiment: Conduct annual surveys with stakeholders to assess their satisfaction with SignaLens' commitment to ethical data practices. Questions 
+ may include:
+ "On a scale of 1-10, how satisfied are you with the transparency of data handling practices?"
+ "Do you feel that your concerns regarding user privacy are adequately addressed?" (Yes/No)
+  By focusing on these measurable outcomes and experiments, SignaLens will ensure that ethical safeguards are effectively implemented, thereby 
+  enhancing user trust and safeguarding sensitive data across its diverse stakeholder base.
 
 
 ****C.3: Ethical Impacts/Issues****
@@ -219,7 +219,7 @@ inaccurate communication.
 
 Ethical Issues for OKR 1: Achieve a minimum of 90% accuracy in sign language translation within the first year.
 
-![OKR 1 risk table](https://photos.fife.usercontent.google.com/pw/AP1GczNMadKgoMPLaJp4OeJX_q-TtRglmRqahR7lIydqrT6YkRIZAsVvJNl_Og=w939-h822-s-no-gm?authuser=0)
+![okr 1 risk table](https://github.com/user-attachments/assets/b05d3f15-8131-4fff-ba18-c5f4acb3131b)
 
 Bias in AI/Machine Learning Models:
 
@@ -340,13 +340,14 @@ protected at all, or it can completely lower the user's guard making them believ
 
 OKR 3:
 
--The surveys may be biased since if the surveys are only sent to those who are familiar with new technology, their feedback does not represent any 
+>The surveys may be biased since if the surveys are only sent to those who are familiar with new technology, their feedback does not represent any 
 of those who are not familiar with the new technology, such as older people or those with not much experience in technology, or those with 
 disabilities. Such a narrow scope will be biased and not inclusive/get proper feedback. Not sending enough surveys as well.
 
-Potential ethical issues related to this OKR include privacy concerns regarding data collection and the risk of miscommunication. For instance, if the AI misinterprets sign language or lip movements, it could lead to misunderstandings that affect personal and professional interactions. Drawing parallels to the WeChat Ban case, where national security and privacy concerns were at the forefront, SignaLens must navigate similar challenges regarding user data handling and transparency. As noted in the WeChat case, the lack of evidence for misuse does not eliminate public concern over data privacy [[3](https://www.thewrap.com/judge-blocks-trumps-wechat-download-ban/)].
+>Potential ethical issues related to this OKR include privacy concerns regarding data collection and the risk of miscommunication. For instance, if the AI misinterprets sign language or lip movements, it could lead to misunderstandings that affect personal and professional interactions. Drawing parallels to the WeChat Ban case, where national security and privacy concerns were at the forefront, SignaLens must navigate similar challenges regarding user data handling and transparency. As noted in the WeChat case, the lack of evidence for misuse does not eliminate public concern over data privacy [[3](https://www.thewrap.com/judge-blocks-trumps-wechat-download-ban/)].
 
-![OKR 3 risk table](https://photos.fife.usercontent.google.com/pw/AP1GczNgf2TroSoEIZZMZB7VM3HbiHU6UyGZ0_H48Wj4VOIjgIHn9uKAfvoKhQ=w656-h214-s-no-gm?authuser=0)
+
+![okr 3 risk table](https://github.com/user-attachments/assets/8265a140-3792-482d-80dd-49bedba0787d)
 
 Bias in Survey Distribution:
 
